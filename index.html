@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrbitWatch — 3D Satellite Tracker</title>
+  </head>
+  <body class="bg-black overflow-hidden">
+    <!-- 3D viewport (owned by src/scene.js) -->
+    <div id="scene-container" class="fixed inset-0"></div>
+    <!-- UI overlay root: pointer-events-none so canvas drag works; interactive children re-enable it -->
+    <div id="ui-root" class="fixed inset-0 pointer-events-none z-10"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
